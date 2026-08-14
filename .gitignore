@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+env.sh
+.adk/
+*.db
+
+# Generated Cloud Run exports can contain project/account metadata.
+*-service.yaml
+
