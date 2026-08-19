@@ -1,4 +1,14 @@
-# Gemini BigQuery Data Agent on Cloud Run
+<h1 align="center">Gemini BigQuery MCP Data Agent</h1>
+
+<p align="center">A read-only analytics agent that connects Gemini to public BigQuery data through Google's managed MCP server.</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Gemini-Agent-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+  <img src="https://img.shields.io/badge/BigQuery-MCP-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery MCP">
+  <img src="https://img.shields.io/badge/Cloud%20Run-deployment-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Cloud Run">
+</p>
+
+## Overview
 
 An Agent Development Kit (ADK) agent that uses Gemini and Google's managed
 BigQuery MCP server to answer questions about the public NYC Citi Bike dataset.
@@ -126,3 +136,7 @@ gcloud run services delete bq-data-agent \
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE).
+
+## Author
+
+**Lingareddy Dhanush** · [GitHub](https://github.com/Dhanush-245)
